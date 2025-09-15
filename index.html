@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Imaging & Diagnostics</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <h1>Shree Imaging and Diagnostics</h1>
+                    <span>Advanced Pathology Services</span>
+                </div>
+                <nav class="header__nav">
+                    <button class="nav-btn" data-page="home">Home</button>
+                    <button class="nav-btn" data-page="feedback">Submit Feedback</button>
+                    <button class="nav-btn" data-page="dashboard">Dashboard</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Homepage -->
+    <main id="homepage" class="page active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h2>Your Opinion Matters</h2>
+                    <p>Help us improve our pathology services by sharing your feedback. Your insights drive our commitment to excellence in healthcare.</p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary btn--lg" data-page="feedback">Submit Feedback</button>
+                        <button class="btn btn--outline btn--lg" data-page="dashboard">View Dashboard</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="services">
+            <div class="container">
+                <h3>CONTACT US</h3>
+                <div class="services__grid">
+                    <div class="service-card">
+                        <h5>0522-4080444,8114101410
+                        </h5>
+                        <p></p>
+                    </div>
+                    <div class="service-card">
+                        <h5>shreediagnostics01@gmail.com</h5>
+                    </div>
+                    
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Feedback Form Page -->
+    <main id="feedback-page" class="page">
+        <div class="container">
+            <div class="form-header">
+                <h2>Patient Feedback Form</h2>
+                <p>Your feedback helps us improve our services and patient care</p>
+            </div>
+
+            <form id="feedback-form" class="feedback-form">
+                <!-- Patient Information -->
+                <div class="card">
+                    <div class="card__header">
+                        <h3>Patient Information</h3>
+                    </div>
+                    <div class="card__body">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="patientName">Full Name *</label>
+                                <input type="text" id="patientName" name="patientName" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-control">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Details -->
+                <div class="card">
+                    <div class="card__header">
+                        <h3>Service Details</h3>
+                    </div>
+                    <div class="card__body">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="visitDate">Date of Visit *</label>
+                                <input type="date" id="visitDate" name="visitDate" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="serviceType">Service Type *</label>
+                                <select id="serviceType" name="serviceType" class="form-control" required>
+                                    <option value="">Select a service</option>
+                                    <option value="Sonography & Colour Doppler">Sonography & Colour Doppler</option>
+                                    <option value="Fetal Anomaly Scan">3D/4D Fetal Anomaly Scan</option>
+                                    <option value="Fetal Echo">Fetal Echo & Adult 2D Echo</option>
+                                    <option value="USG">High Frequency/Small Parts USG</option>
+                                    <option value="Digital X-Ray">Digital Skigram (digital X-Ray)</option>
+                                    <option value="BARIUM STUDIES">HSG, MCU, RGU, IVP, Barium Studies</option>
+                                    <option value="USG INTERVENTIONS">USG Guided Interventions</option>
+                                    <option value="finac and biopsy">Fnac & Biopsy </option>
+                                    <option value="master health checkups">Master health check-ups</option>
+                                    <option value="CT & MRI">Facilitation of CT Scan & MRI Scan</option>
+                                    <option value="physiotherapy">Physiotherapy Facility also available)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ratings -->
+                <div class="card">
+                    <div class="card__header">
+                        <h3>Rate Your Experience</h3>
+                        <p>Please rate each aspect of our service (1 = Poor, 5 = Excellent)</p>
+                    </div>
+                    <div class="card__body">
+                        <div class="ratings-grid">
+                            <div class="rating-item">
+                                <label class="rating-label">Overall Satisfaction</label>
+                                <div class="star-rating" data-rating="overallSatisfaction">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                            <div class="rating-item">
+                                <label class="rating-label">Staff Friendliness & Professionalism</label>
+                                <div class="star-rating" data-rating="staffFriendliness">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                            <div class="rating-item">
+                                <label class="rating-label">Waiting Time</label>
+                                <div class="star-rating" data-rating="waitingTime">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                            <div class="rating-item">
+                                <label class="rating-label">Facility Cleanliness</label>
+                                <div class="star-rating" data-rating="facilityCleanliness">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                            <div class="rating-item">
+                                <label class="rating-label">Report Accuracy & Clarity</label>
+                                <div class="star-rating" data-rating="reportAccuracy">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                            <div class="rating-item">
+                                <label class="rating-label">Ease of Appointment Booking</label>
+                                <div class="star-rating" data-rating="appointmentBooking">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                            <div class="rating-item">
+                                <label class="rating-label">Communication & Information</label>
+                                <div class="star-rating" data-rating="communication">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                            <div class="rating-item">
+                                <label class="rating-label">Value for Money</label>
+                                <div class="star-rating" data-rating="valueForMoney">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comments and Additional Feedback -->
+                <div class="card">
+                    <div class="card__header">
+                        <h3>Additional Feedback</h3>
+                    </div>
+                    <div class="card__body">
+                        <div class="form-group">
+                            <label class="form-label" for="comments">Comments about your experience</label>
+                            <textarea id="comments" name="comments" class="form-control" rows="4" placeholder="Please share your detailed feedback..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="suggestions">Suggestions for improvement</label>
+                            <textarea id="suggestions" name="suggestions" class="form-control" rows="3" placeholder="How can we serve you better?"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="wouldRecommend">Would you recommend our services?</label>
+                            <select id="wouldRecommend" name="wouldRecommend" class="form-control">
+                                <option value="">Please select</option>
+                                <option value="Yes">Yes, definitely</option>
+                                <option value="Maybe">Maybe</option>
+                                <option value="No">No</option>
+                            </select>
+                        </div>
+                        <div class="form-checkboxes">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="anonymous" name="anonymous">
+                                Submit feedback anonymously
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                I consent to the use of this feedback for service improvement *
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn--primary btn--lg">Submit Feedback</button>
+                    <button type="reset" class="btn btn--outline btn--lg">Clear Form</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Dashboard Page -->
+    <main id="dashboard-page" class="page">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>Feedback Dashboard</h2>
+                <div class="dashboard-actions">
+                    <button id="export-btn" class="btn btn--outline">Export CSV</button>
+                    <input type="text" id="search-input" class="form-control search-input" placeholder="Search feedback...">
+                </div>
+            </div>
+
+            <!-- Statistics Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 id="total-feedback">0</h3>
+                    <p>Total Feedback</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="avg-rating">0.0</h3>
+                    <p>Average Rating</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="recent-feedback">0</h3>
+                    <p>This Month</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="pending-review">0</h3>
+                    <p>Pending Review</p>
+                </div>
+            </div>
+                </select>
+                <select id="rating-filter" class="form-control">
+                    <option value="">All Ratings</option>
+                    <option value="5">5 Stars</option>
+                    <option value="4">4 Stars</option>
+                    <option value="3">3 Stars</option>
+                    <option value="2">2 Stars</option>
+                    <option value="1">1 Star</option>
+                </select>
+                <input type="date" id="date-filter" class="form-control">
+            </div>
+
+            <!-- Feedback Table -->
+            <div class="feedback-table-container">
+                <table class="feedback-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Patient</th>
+                            <th>Service</th>
+                            <th>Overall Rating</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="feedback-tbody">
+                        <!-- Feedback entries will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Feedback Detail Modal -->
+    <div id="feedback-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Feedback Details</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Feedback details will be inserted here -->
+            </div>
+            <div class="modal-footer">
+                <button id="mark-reviewed" class="btn btn--primary">Mark as Reviewed</button>
+                <button class="btn btn--outline modal-close">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success-message" class="message message--success hidden">
+        <div class="message-content">
+            <strong>Success!</strong> Your feedback has been submitted successfully.
+        </div>
+    </div>
+
+    <!-- Error Message -->
+    <div id="error-message" class="message message--error hidden">
+        <div class="message-content">
+            <strong>Error!</strong> <span id="error-text">Something went wrong.</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
